@@ -5,6 +5,7 @@ For this course, we only use books that you can access for free on line. But I e
 
 ### On Data Visualization
 [Fundamentals of Data Visualization](https://clauswilke.com/dataviz/), by Claus O. Wilke. 
+
 [Scientific Visualization: Python + Matplotlib](https://github.com/rougier/scientific-visualization-book), by Nicolas P. Rougier 
 (this is a more technical book, we will use it very little, but I encourage you to check it out if you are into beautiful visualisations)
 
