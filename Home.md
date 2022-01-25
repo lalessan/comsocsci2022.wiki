@@ -6,4 +6,4 @@ The class is taught flipped classroom style, where the the lecture and homework 
 
 ## Exercises
 
-[Before week 1](https://nbviewer.jupyter.org/github/lalessan/comsocsci2022/blob/master/lectures/Before_week_1.ipynb). Take a look at this page before you do anything. This class most likely works a little bit differently from other classes you've taken. The notebook explains pretty much everything - the rest will be explained during the lectures. In case the link doesn't work, you can also see the file [here](https://github.com/lalessan/comsocsci2022/blob/master/lectures/Before_week_1.ipynb) on Github, but the videos won't display properly
+[Before week 1](https://nbviewer.org/github/lalessan/comsocsci2022/blob/main/lectures/Before_week_1.ipynb). Take a look at this page before you do anything. This class most likely works a little bit differently from other classes you've taken. The notebook explains pretty much everything - the rest will be explained during the lectures. In case the link doesn't work, you can also see the file [here](https://github.com/lalessan/comsocsci2022/blob/master/lectures/Before_week_1.ipynb) on Github, but the videos won't display properly
