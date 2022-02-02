@@ -16,4 +16,4 @@ The class is taught flipped classroom style, where the the lecture and homework 
 
 [Week 2: Data Exploration using Visualization]
 
- * __Reading__: [Sections 2, 3.2, 5 and 7 of the data visualization book](https://clauswilke.com/dataviz/directory-of-visualizations.html)
+
