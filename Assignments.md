@@ -13,15 +13,19 @@ The lectures in this class run over 8 weeks. Each week, we will post a number of
 
 
 ### Formalia regarding Assignments 1 & 2
-I will be grading your .ipynb file, which should be uploaded via DTU Learn.
+* Create a repository on GitHub or GitLab, where we can assess the commit history of the individual members of the group. The repository should stay private until the assignment is due.
+* Collaboratively work on the assignment as a group. 
+* The repo should include a Jupyter notebook (named Assignment1.ipynb or Assignment2.ipynb) that includes the solution to all exercises in the assignment. 
 
 For the delivery:
 
-> give the file any name, e.g. `Assignment1.ipynb`
+> make your repository public (on the day of the assignment submission)
 
-> make sure that your code runs and renders all images, prints, etc before you save your file and upload. We recommend restarting the kernel under 'Kernel' and then clicking Cell --> Run all before uploading.
+> upload the link to the GitHub repository on DTU Learn
 
-> double check that your file renders correctly once you've uploaded it (you will be able to do this as part of the upload procedure). Remember that you'll be annoyed to get bad evaluations because no-one could see your plots.
+> make sure that your code runs and renders all images, prints, etc. We recommend restarting the kernel under 'Kernel' and then clicking Cell --> Run all before uploading.
+
+> double check that your file renders correctly. Remember that you'll be annoyed to get bad evaluations because no-one could see your plots.
 
 * To help me navigate the Notebook, it's a good idea to repeat the question you're answering.
 * Try to control the length of your notebook. While grading, I look at how you prioritise material and express yourself clearly and succinctly.
@@ -30,4 +34,4 @@ For the delivery:
 * The notebook is designed to contain your code, so do include it. But do keep it short & neat (minimize long outputs, etc)
 * Format your plots properly. Axes must be labeled, make sure there's text explaining the figure, etc.
 * Make sure that you use references when they're needed and follow academic standards.
-* Be precise, write in objective language (avoid: "I think ...", "In my opinon...", etc) - if you make an observation, support it with data.
+* Be precise, write in objective language (avoid: "I think ...", "In my opinion...", etc) - if you make an observation, support it with data.
