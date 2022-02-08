@@ -14,7 +14,7 @@ The class is taught flipped classroom style, where the the lecture and homework 
  * __Reading__: [Bit by Bit, sections 2.1 to 2.3](https://www.bitbybitbook.com/en/1st-ed/observing-behavior/observing-intro/) Read sections 2.1 to 2.3. The idea is for you to understand, in general terms, advantages and challenges of large observational datasets (a.k.a. Big Data) for social studies.
 
 
-[Week 2: Data Exploration using Visualization]This week we will learn the basics of Data Visualisation, first by reading and listening to some theory, then with some practical exercises. We will use exploratory data visualisation to figure out how Redditors engaged in discussions around GME throughout last year, and get some understanding of how the online discussion related to changes in the stock price. 
+[Week 2: Data Exploration using Visualization](https://nbviewer.org/github/lalessan/comsocsci2022/blob/main/lectures/Week2.ipynb) This week we will learn the basics of Data Visualisation, first by reading and listening to some theory, then with some practical exercises. We will use exploratory data visualisation to figure out how Redditors engaged in discussions around GME throughout last year, and get some understanding of how the online discussion related to changes in the stock price. 
 
  * __Reading__: [Sections 3.1, 3.2, 7.1, 12.1, 12.2, and 14.1 of the data visualization book](https://clauswilke.com/dataviz/index.html)
 
