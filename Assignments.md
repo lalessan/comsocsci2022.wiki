@@ -21,7 +21,9 @@ For the delivery:
 
 > make your repository public (on the day of the assignment submission)
 
-> upload the link to the GitHub repository on DTU Learn
+> upload the Jupyter notebook on DTU Learn
+
+> the first cell of the notebook should include the link to your group's Github repository and a contribution statement 
 
 > make sure that your code runs and renders all images, prints, etc. We recommend restarting the kernel under 'Kernel' and then clicking Cell --> Run all before uploading.
 
