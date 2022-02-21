@@ -2,7 +2,7 @@
 
 * Assignment 1
     * _Posted_: During Lecture 4
-    * _Due_: Monday, March 1st, 23:55
+    * _Due_: Tuesday, March 1st, 23:55
 
 * Assignment 2
     * _Posted_: During Lecture 8
