@@ -24,8 +24,6 @@ For the delivery:
 >
 > upload the Jupyter notebook on DTU Learn
 >
-> the first cell of the notebook should include the link to your group's Github repository and a contribution statement 
->
 > make sure that your code runs and renders all images, prints, etc. We recommend restarting the kernel under 'Kernel' and then clicking Cell --> Run all before uploading.
 >
 > double check that your file renders correctly. Remember that you'll be annoyed to get bad evaluations because no-one could see your plots.
