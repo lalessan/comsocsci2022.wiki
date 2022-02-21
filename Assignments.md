@@ -16,6 +16,7 @@ The lectures in this class run over 8 weeks. Each week, we will post a number of
 * Create a repository on GitHub or GitLab, where we can assess the commit history of the individual members of the group. The repository should stay private until the assignment is due.
 * Collaboratively work on the assignment as a group. 
 * The repo should include a Jupyter notebook (named Assignment1.ipynb or Assignment2.ipynb) that includes the solution to all exercises in the assignment. 
+* **Important**: The first cell of the notebook should include the link to your Github repository and a contribution statement.
 
 For the delivery:
 
