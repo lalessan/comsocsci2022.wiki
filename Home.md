@@ -29,4 +29,4 @@ The class is taught flipped classroom style, where the the lecture and homework 
 
  * __Reading__: [Chapter 3 of the Network Science book](http://networksciencebook.com/chapter/3).  The most important sections are 3.1 to 3.4 and 3.8 to 3.10, so focus on that.
 
-* __Assignment__: [Assignment 1 is live](https://nbviewer.jupyter.org/github/lalessan/comsocsci2022/blob/main/assignments/Assignment1.ipynb)
+* __Assignment__: [Assignment 1 is live!](https://nbviewer.jupyter.org/github/lalessan/comsocsci2022/blob/main/assignments/Assignment1.ipynb)
