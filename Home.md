@@ -30,3 +30,8 @@ The class is taught flipped classroom style, where the the lecture and homework 
  * __Reading__: [Chapter 3 of the Network Science book](http://networksciencebook.com/chapter/3).  The most important sections are 3.1 to 3.4 and 3.8 to 3.10, so focus on that.
 
 * __Assignment__: [Assignment 1 is live!](https://nbviewer.jupyter.org/github/lalessan/comsocsci2022/blob/main/assignments/Assignment1.ipynb)
+
+
+[Week 5: NLTK I ](https://nbviewer.jupyter.org/github/lalessan/comsocsci2022/blob/main/lectures/Week5.ipynb). We're changing gears. We've looked at the networks in Reddit. Now we'll put together the tools for working with the text. This first week is going to be a walk in the park - so we'll just be installing the software, reading the book a bit, and solving some exercises. Easy-peasy. (Plus, if you're behind, today's light load makes it a nice day to catch up on everything else). 
+
+ * __Reading__: [Chapter 1 (sections 1.1 to 1.3) and Chapter 2 (sections 2.1 to 2.4) of the Natural Language Processing with Python (NLPP) book](http://www.nltk.org/book/).
