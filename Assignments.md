@@ -6,7 +6,7 @@
 
 * Assignment 2
     * _Posted_: During Lecture 8
-    * _Due_: Tuesday, April 5th, 23:55
+    * _Due_: Wednesday, March 30th, 23:55
 
 ## Assignments 
 The lectures in this class run over 8 weeks. Each week, we will post a number of exercises. After a set of lectures, I will post an assignment. The assignment is a subset of the exercises. This means that, if you solve the exercises each week, the assignments will be easy. 
