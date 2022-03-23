@@ -9,7 +9,7 @@ The class is taught flipped classroom style, where the the lecture and homework 
 
 [Assignment 1](https://nbviewer.org/github/lalessan/comsocsci2022/blob/main/assignments/Assignment1.ipynb)
 
-[Assignment 2](https://nbviewer.org/github/lalessan/comsocsci2022/blob/main/assignments/Assignment2.ipynb).
+[Assignment 2](https://nbviewer.org/github/lalessan/comsocsci2022/blob/main/assignments/Assignment2.ipynb)
 
 ## Exercises
 
